@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (used for the local web server and tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs, local settings and test output
+*.log
+.env
+.env.*
+.playwright/
+test-results/
+playwright-report/

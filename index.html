@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Elements of You — the periodic table inside your body</title>
+  <meta name="description" content="An interactive 3D periodic table of the elements your body uses, with illustrated cards showing what each one does.">
+  <meta name="theme-color" content="#070a18">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='2' width='26' height='28' rx='6' fill='%23141a3a' stroke='%23ffb454' stroke-width='2'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='17' font-weight='700' text-anchor='middle' fill='%23ffd9a6'%3EO%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="masthead" id="masthead">
+    <div class="title">
+      <h1>The Elements of <em>You</em></h1>
+      <p>27 of the 118 elements have a job — or a possible one — in your body.
+        <span class="fine-hint">Hover to light them up, click to flip.</span><span class="touch-hint">Tap one to flip it over.</span></p>
+    </div>
+    <nav class="legend" id="legend" aria-label="Highlight a group of elements"></nav>
+  </header>
+
+  <div class="hud" id="hud" aria-live="polite" hidden></div>
+  <ul class="sr-only" id="sr-list" aria-label="Elements your body uses"></ul>
+  <div class="fallback" id="fallback" hidden></div>
+
+  <footer class="footnote" id="footnote">
+    <p>Amounts are approximate, for a 70 kg adult. Roles of “possibly useful” elements are still debated.
+      <span class="touch-hint">Pinch to zoom.</span></p>
+    <p>Sources:
+      <a href="https://ods.od.nih.gov/factsheets/list-all/" target="_blank" rel="noopener">NIH ODS</a>
+      <a href="https://lpi.oregonstate.edu/mic" target="_blank" rel="noopener">Linus Pauling Institute</a>
+      <a href="https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values" target="_blank" rel="noopener">EFSA</a>
+      <a href="https://en.wikipedia.org/wiki/Composition_of_the_human_body" target="_blank" rel="noopener">Wikipedia</a>
+    </p>
+  </footer>
+
+  <noscript><p class="noscript">This interactive periodic table needs JavaScript.</p></noscript>
+
+  <script src="js/elements.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/art/kit.js"></script>
+  <script src="js/art/atom.js"></script>
+  <script src="js/art/bulk.js"></script>
+  <script src="js/art/minerals.js"></script>
+  <script src="js/art/trace.js"></script>
+  <script src="js/art/debated.js"></script>
+  <script src="js/bodymap.js"></script>
+  <script src="js/card.js"></script>
+  <script src="js/scene.js"></script>
+</body>
+</html>
